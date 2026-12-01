@@ -1,0 +1,18 @@
+/*
+ * Memes Pool design tokens.
+ * Same values as colors.json. Fonts are not bundled. Load Bricolage Grotesque
+ * and DM Mono yourself, or the fallbacks apply.
+ */
+:root {
+  /* Colors */
+  --mp-coral: #e2705a;                /* Accent, focus rings, highlights */
+  --mp-base: #0c0d0f;                 /* Near-black page background */
+  --mp-bone: #f0ede6;                 /* Primary text and marks on dark */
+  --mp-ink: #111214;                  /* Marks and text on light */
+  --mp-avatar-orange-top: #ed8a57;    /* Profile picture gradient, top */
+  --mp-avatar-orange-bottom: #c45c3e; /* Profile picture gradient, bottom */
+
+  /* Typography */
+  --mp-font-display: "Bricolage Grotesque", Inter, system-ui, sans-serif;
+  --mp-font-mono: "DM Mono", ui-monospace, monospace;
+}

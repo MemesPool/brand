@@ -1,0 +1,19 @@
+{
+  "name": "Memes Pool",
+  "colors": {
+    "coral": { "hex": "#e2705a", "usage": "Accent, focus rings, highlights" },
+    "base": { "hex": "#0c0d0f", "usage": "Near-black page background" },
+    "bone": { "hex": "#f0ede6", "usage": "Primary text and marks on dark" },
+    "ink": { "hex": "#111214", "usage": "Marks and text on light" },
+    "avatarOrangeTop": { "hex": "#ed8a57", "usage": "Profile picture gradient, top" },
+    "avatarOrangeBottom": { "hex": "#c45c3e", "usage": "Profile picture gradient, bottom" }
+  },
+  "fonts": {
+    "display": { "family": "Bricolage Grotesque", "fallback": "Inter, system-ui, sans-serif" },
+    "mono": { "family": "DM Mono", "fallback": "ui-monospace, monospace" }
+  },
+  "logo": {
+    "clearSpace": "at least the width of one eye of the mark, on every side",
+    "wordmark": "memes pool"
+  }
+}
